@@ -4,7 +4,7 @@ Informatics for Integrating Biology and Bedside (i2b2) is an informatics framewo
 
 i2b2 is a self service, fasting computing and user friendly tool. Apart from just numbers you can also visualize with demographic, medications and diagnosis breakdowns and compare two population sets. You can find a demo at [NextGenBiomedicalInformatics-PublicLibrary](https://mailmissouri.sharepoint.com/:f:/r/sites/NextGenBiomedicalInformatics-PublicLibrary-Ogrp/Shared%20Documents/NextGen%20BMI-%20Services/NextGen%20BMI-%20i2b2?csf=1&web=1&e=9a6dOO)
 
-### _Disclaimer: End users should not download row level data on to their local desktops._
+### _Disclaimer: End users refrain from extracting row level data from the designated environment._
 
 ### i2b2 can be leveraged for: 
 
