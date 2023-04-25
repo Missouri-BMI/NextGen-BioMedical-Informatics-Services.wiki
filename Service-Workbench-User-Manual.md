@@ -10,7 +10,7 @@ Upon approval of account request, an AWS user account will be created for you. A
 
 You should be able to see the following landing page and log into the service workbench portal with your AWS credentials and MFA. Make sure to bookmark the above url for recurrent visits. 
 
-![landing-page](res/img/landing-page.png)
+![landing-page](![image](https://user-images.githubusercontent.com/73365776/234323083-da8e10d8-9858-4a1f-a4ac-e46117a223a5.png))
 
 *Note: you will be re-directed to the AWS SSO log-in page to sign into your service workbench page. If not re-directed, that usually suggests that your current AWS session hasn’t expired.*
 
