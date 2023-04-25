@@ -5,7 +5,7 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 
 *******************************************************************************
 
-# Swnoflake Web Interface
+# Snowflake Web Interface
 There are two Snowflake web interface available to use:  
 - Classic (default): when you first log in to snowflake, you may land on the Classic console: 
 
