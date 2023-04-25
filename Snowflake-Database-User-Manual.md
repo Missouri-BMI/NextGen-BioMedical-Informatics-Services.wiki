@@ -73,7 +73,7 @@ Databases and schemas are used to organize data stored in Snowflake:
 
 Source data catalogs linked below contains more details on all data views contained in Outback: 
 
-> [GROUSE Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog)
+> [Source Data Catalog](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Dictionary)
 
 ************************************************************************************
 
