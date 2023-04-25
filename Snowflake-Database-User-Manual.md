@@ -17,7 +17,7 @@ There are two Snowflake web interface available to use:
 
 Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile. In near future, this classic console will be obsolete and replaced by the Snowsight interface. 
 
-<img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234342087-94cb38b8-1451-4a21-a12b-ced7d30a1830.png">
+<img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234343107-a6c4c8b5-d4b4-47c9-adab-bf671e35f2d7.png">
 
 ***************************************************************************
 
@@ -25,6 +25,11 @@ Once switching over, you will be asked to set Snowsight console as your default 
 An acctivation email should be sent to your registering email account with instructions on setting up password and multi-factor authentication (MFA). Snowflake allow any user to self-enroll in MFA, which can be completed through the classic web interface:  
 
 ![image](https://user-images.githubusercontent.com/73365776/234335029-dabdaba2-0976-44ec-8406-8172fa2b57db.png)
+
+In snow sight you can find the settings under your name at top right corner. 
+
+<img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234342468-078dbaf6-886f-40d6-8db0-c19e332b4058.png">
+
 
 Or the Snowsight interface: 
 
