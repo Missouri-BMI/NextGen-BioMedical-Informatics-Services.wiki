@@ -17,7 +17,9 @@ You should be able to see the following landing page and log into the service wo
 
 After successfully loggin in, the home page of your AWS SWB space looks like the following with 4 sub-sections found on the sidebar: 
 
-<img src= "https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png" width = "100" height = "100">
+<p align="center">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png">
+</p>
 
 - Dashboard: default home page to show your computational spending over the past 30 days
 - SSH Keys: SSH keys generation for linux workspace log-in
