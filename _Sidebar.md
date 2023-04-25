@@ -4,8 +4,10 @@
 * [Types of Service Workspaces](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Service-Workbench-Workspace-Types)
 
 ** NextGen BMI Research Database **
-* [Introduction](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Our-Research-Database)
-
+* [Data Dictionary](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
+* [Data Sources](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
+* [Date Shifting](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
+* [Data Types](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
 
 **i2b2**
 * [About and Ontology](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
