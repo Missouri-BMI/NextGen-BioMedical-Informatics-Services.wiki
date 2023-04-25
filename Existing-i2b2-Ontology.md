@@ -16,7 +16,7 @@ We will preserve the relationship between care encounters but randomly shifted d
 # Harvest Table 
 
 
-# Existing Ontology
+# Ontology
 ## Demographics
 * Age
 * Data Completeness 
