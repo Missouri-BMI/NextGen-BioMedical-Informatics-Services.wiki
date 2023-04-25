@@ -6,12 +6,12 @@ i2b2 is a self service, fasting computing and user friendly tool. Apart from jus
 
 ### i2b2 can be leveraged for: 
 
-•Assistance with study design and eligibility criteria 
-•Cohort identification 
-•Recruitment of patients to studies 
-•Population health research 
-•Retrospective data analysis 
-•Hypothesis generation
+* Assistance with study design and eligibility criteria 
+* Cohort identification 
+* Recruitment of patients to studies 
+* Population health research 
+* Retrospective data analysis 
+* Hypothesis generation
 
 # Ontology
 ## Demographics
