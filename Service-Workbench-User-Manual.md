@@ -17,7 +17,7 @@ You should be able to see the following landing page and log into the service wo
 
 After successfully loggin in, the home page of your AWS SWB space looks like the following with 4 sub-sections found on the sidebar: 
 
-![swb-home-page](res/img/home-page.png)
+![image](https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png)
 
 - Dashboard: default home page to show your computational spending over the past 30 days
 - SSH Keys: SSH keys generation for linux workspace log-in
@@ -31,27 +31,28 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 ## What is a Study? 
 A **Study** is a mechanism **creating a shared and persistent storage space (i.e. s3 bucket)** accessible by multiple workspaces and/or multiple users. However, you may skip the study creation study to start a stand-alone workspace. But note that the stand-alone workspace will only have non-persistent storage (i.e. ephemeral storage), which will cannot be recovered if your workspace gets terminated on purpose or due to other system issue. There are two types of study: **My Study** and **Organization Study**. 
 
-**My Study** creates an individual study data storage space which is only visible to the creator. Following the steps show in the figure below to create a My Study.
+![image](https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png)
 
-![my-study](res/img/my-study.png)
+**My Study** creates an individual study data storage space which is only visible to the creator. Following the steps show in the figure below to create a My Study.
 
 **Organization Study** creates a shared study data storage space accessible by multiple approved users to collaborate. **Most of the time, SWB administrators should have pre-created an Organization Study for you based on your request.** However,you may still create your organizaion study if needed, which may require additional parameters as shown below: 
 
-![org-study](res/img/org-study.png)
+![image](https://user-images.githubusercontent.com/73365776/234324513-bc2a293c-1c5e-47c3-8d86-36c3d2e054b7.png)
 
-There are three pre-defined roles can be used to manage an organization study: “admin”, “read-write”, and ”read-only”. Please note that only existing and active SWB users can be added from a pre-populated list. If someone you want to add can not be found, please email <ask-umbmi@umsystem.edu> for support. 
+There are three pre-defined roles can be used to manage an organization study: “admin”, “read-write”, and ”read-only”. Please note that only existing and active SWB users can be added from a pre-populated list. If someone you want to add can not be found, please email < [inforamtics@health.missouri.edu](mailto:inforamtics@health.missouri.edu)> for support. 
 
-![org-study-role](res/img/org-study-role.png)
+![image](https://user-images.githubusercontent.com/73365776/234324749-b5f41116-d12b-4d21-a7da-ccd4a94f3ae3.png)
 
 ## What is a Workspace? 
 A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. There are two ways to create your workspace:
-a) create a **study-associated workspace (highly recommended)**: associating workspace with a study will enable the creation of shared and persistent storage space. 
+* create a **study-associated workspace (highly recommended)**: associating workspace with a study will enable the creation of shared and persistent storage space. 
 OR 
-b) create a stand-alone workspace: such workspace will not have persistent storage and you may risking loosing all of your data if the workspace gets terminated for any reason; 
+* create a stand-alone workspace: such workspace will not have persistent storage and you may risking loosing all of your data if the workspace gets terminated for any reason.
 
 We have pre-configured the following 6 templated workspace types for research use, 3 standard workspaces for general use and 2 specialized workspace with licensed software: 
 
-![workspace-type-overview](res/img/workspace-type-overview.PNG)
+![image](https://user-images.githubusercontent.com/73365776/234325144-f6d2d9db-71e2-49da-a042-59b20cc42234.png)
+![image](https://user-images.githubusercontent.com/73365776/234325206-0a42444a-7a90-4d52-9d29-8ebacfb86319.png)
 
 - Standard workspace types include:
     - Windows Virtual Machine ("EC2-Windows")
@@ -61,35 +62,31 @@ We have pre-configured the following 6 templated workspace types for research us
     - Windows Virtual Machine with SAS 9.4 (enterprise license) preinstalled ("EC2-Special-SAS")
     - Windows Virtual Machine with [CLAMP](https://clamp.uth.edu/) Software preinstalled ("EC2-Special-CLAMP")
     
-A complete list of configuration details and softwares installed for each workspace type can be found in the _[Service Workbench Workspace Types](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-Workspace-Types)_ wiki page. 
+A complete list of configuration details and softwares installed for each workspace type can be found in the _[Service Workbench Workspace Types](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/)_ wiki page. 
 
 ### Launch a Workspace
 There are currently three types of workspace that can be launched for any study. For each workspace type, we provisioned multipled types of instances with different levels of memory and computational power. It is always highly recommended to deploy a workspace under a study for presistent storage: 
 
-![workspace1](res/img/workspace1.png)
+![image](https://user-images.githubusercontent.com/73365776/234325564-fa343eb3-dcd1-4fbf-8181-2bfcdddca27f.png)
 
-![workspace2](res/img/workspace2.png)
+![image](https://user-images.githubusercontent.com/73365776/234325615-0571a82c-1f46-4aea-918c-43dc28f93e79.png)
 
-************************************************
-
-### Launch a Windows Workspace
 Windows workspace are deployed using remote desktop protocol (RDP) under service workbench. If you are using a windows machine, RDP comes with the OS system. If your operating system (OS) is macOS, then you will need to install a RDP client.
 
 #### Workspace Parameters
 Once a windows workspace has been successfully provisioned for your study, you will be provided with RDP launching parameters as follows:
 
-![workspace-windows-param](res/img/workspace-windows-param.png)
+![image](https://user-images.githubusercontent.com/73365776/234325864-d7cd67d2-30a3-410f-9385-b8fc6225f6b7.png)
 
 #### Remote Desktop Connection
 If you are a windows user, type “RDP” in the search box on taskbar and open a new Remote Desktop Connection session as shown in the figures below:
 
-![workspace-windows-rdp1](res/img/workspace-windows-rdp1.png)
-
-![workspace-windows-rdp2](res/img/workspace-windows-rdp2.png)
+![image](https://user-images.githubusercontent.com/73365776/234325929-73455d6d-1ae3-4341-ad20-4058511c5eab.png)
+![image](https://user-images.githubusercontent.com/73365776/234325952-1b0a12cf-64a7-404f-8ea1-26bfa8e03ecc.png)
 
 It would take around ~20 minutes for the remote desktop to launch. When you first launch the remote desktop session, it will ask for a network option **“Do you want to allow your PC to be discoverable by other PCs and devices on this network?“** - choose **“Yes”** to make it discoverable, so that you will be able to log back in next time. 
 
-![workspace-windows-discoverable](res/img/workspace-windows-discoverable.png)
+![image](https://user-images.githubusercontent.com/73365776/234326034-f88507af-2822-4776-b216-290a8b5c0618.png)
 
 ************************************************
 
@@ -111,38 +108,38 @@ educational licensed MobaXterm installer. Other users can use the [private vers
 
 When downloading from the SharePoint link, download both files individually by right clicking on the files and selecting download on both.
 
-![mobaxterm](res/img/mobaxterm.png)
+![image](https://user-images.githubusercontent.com/73365776/234326255-baf512d7-e317-4e43-9091-22e0d007cdf1.png)
 
 Make sure both files are fully downloading and **are in the same location** then double click on the `.msi` to start the installation wizard. Use the default settings for the installation.
 
-![mobaxterm-install](res/img/mobaxterm-install.png)
+![image](https://user-images.githubusercontent.com/73365776/234326363-7c0db3b0-2a10-4c0f-8d50-462a900ec4e9.png)
 
 2. **Configure MobaXterm User Environment** - Once complete, launch MobaXterm to have it set up your user environment, and click “Start Local Terminal.” 
 
-![mobaxterm-start-terminal](res/img/mobaxterm-start-terminal.png)
+![image](https://user-images.githubusercontent.com/73365776/234326431-767a344d-839c-4c43-92a1-6f2829db5621.png)
 
-Enter the following bash commands to create your ssh key folder for use with these instructions:
+Enter the following bash commands to create your ** _ssh key_** folder for use with these instructions:
 
 ```shell
-mkdir .ssh
-chmod 700 .ssh
+_mkdir .ssh_
+_chmod 700 .ssh_
 ```
 
-3. **Connect to SWB Linux workspace** - Confirm where `<path-to-home>.ssh` used by MobaXterm. The path is likely to be similar to the following:
+3. **Connect to SWB Linux workspace** - Confirm where `_<path-to-home>.ssh_` used by MobaXterm. The path is likely to be similar to the following:
 
-`C:\Users\(Your Username)\(OneDrive-University of Missouri)\Documents\MobaXterm\home\.ssh`
+`_C:\Users\(Your Username)\(OneDrive-University of Missouri)\Documents\MobaXterm\home\.ssh_`
 
-But if you are uncertain, you may also navigate to `MobaXterm -> Settings -> General -> Persistent home directory` to confirm the path to the MobaXterm default home directory:
+But if you are uncertain, you may also navigate to `_MobaXterm -> Settings -> General -> Persistent home directory_` to confirm the path to the MobaXterm default home directory:
 
-![mobaxterm-dir](res/img/mobaxterm-dir.png)
+![image](https://user-images.githubusercontent.com/73365776/234326939-7738c03c-90af-46e9-b2b5-22f1b71fcaca.png)
 
 **Go to Service Workbench (SWB)**, navigate to the Linux workspace you launched, and click the `Connections` button. Then click `Create Key` as indicated, and follow the prompts. `Download` your `private key`, and if prompted for a location, navigate and save to the `<path-to-home>.ssh` folder, to make it accessible by MobaXterm. If not prompted, open your Downloads folder on your local PC, and cut and paste the `<keyname>.pem` file you downloaded into the `<path-to-home>.ssh` folder. If you copy it anywhere else, make sure to only store this `private key` file in a location you know to be secure, preferably encrypted!
 
-![swb-linux-connect](res/img/swb-linux-connect.png)
+![image](https://user-images.githubusercontent.com/73365776/234327065-393cc588-9b3b-416d-96ec-537c3df1a567.png)
 
 **Return to SWB** and click `Done` in the download prompt, then click `Use This SSH Key` next to the key you just created. Retrieve `public-host` information by clicking the `Copy` icon to the right of the first Host (public) line in the directions that appear, for later use in these instructions. Note that you only have 60 seconds to complete make the connection:
 
-![swb-linux-ssh](res/img/swb-linux-ssh.png)
+![image](https://user-images.githubusercontent.com/73365776/234327124-479567a2-6c14-4f35-88db-82353147588e.png)
 
 **Return to your MobaXterm local terminal**, and first enter the following command to fully secure and enable use of your private key from within MobaXterm:
 
@@ -158,52 +155,7 @@ ssh -CY -i "[path-to-ssh-key].pem" ec2-user@[public-host]
 
 Note that the `[path-to-ssh-key]` is by default at `/home/mobaxterm/.ssh/(keyname)`, but can be different if you have the ssh key saved in a different directory. This will securely connect you to your AWS Linux workspace over an SSH tunnel with X11 Forwarding configured, so any graphical applications you run will display in your local MobaXterm environment.
 
-************************************************
 
-### Whitelist IP Addresses
-If you want to work on the same workspace but from different location (thus different IP address), you will need to whitelist your new IP address using the `Edit CIDRs` option. To minimize risk, we highly recommend you to always clear up old IP addresses and add current one below launching any workspace. 
-
-![add-ip](res/img/add-ip.png)
-
-**!!Please follow the best practice and only access your workspace from “Domain networks” (such as a workplace network) or “Private networks” (such as your home or work networks)!!**
-
-### Stop a Workspace
-Go to `Workspace` page from sidebar and stop the unused workspace to minimize costs. You can always re-start the workspace, which only takes less than 1 minute.
-
-![stop-workspace](res/img/stop-workspace.png)
-
-### Terminate a Workspace
-Go to `Workspace` page from sidebar and terminate the workspace that you will never use or want to destroy. **Please note that the terminated workspace cannot be recovered, except for data saved on D: (data) drive when workspace was created with association to a study.**
-
-![terminate-workspace](res/img/terminate-workspace.png)
-
-### Study Data Sync Verification
-For workspaces which are "fully synced" there is a background application that handles keeping the data on the workspace study drive backed up into the corresponding study S3 bucket/folder.  For very large files, this can take extended time and the probability exists that a sync will get interrupted by a workspace shutdown before the disk to bucket sync can complete.  
-  
-To compare and verify study data between the cloud bucket and a workspace sync drive:  
-  
-1. Within your Service Workbench workspace, log in to https://aws.nextgenbmi.umsystem.edu  
-2. Navigate to your study entry under the Studies sidebar entry  
-3. Expand the Files list under your study, to review the file entries and sizes, and compare them to the files under the study drive (typically D:)  
-4. If there are any discrepancies, you can use the Upload Files button within the SWB web interface to manually back up any files that have not synchronized.
-
-************************************************
-
-## Standard Operating Procedure (SOP)
-
--   No cell (e.g. admittances, discharges, patients, services) 10 or less may be displayed outside of the provisioned AWS computing environment. Also, no use of percentages or other mathematical formulas may be used if they result in the display of a cell 10 or less.
-
--   Researchers should not download, copy and paste, or transmit any raw data (i.e. patient-level or encounter-level identifiers in conjunction with medical records) off of the provisioned AWS computing environment. Patient-level or encounter-level identifiers includes: patient number, encounter number, a combination of any characteristics that could uniquely identify the individual subject.
-
-- Researchers should not install any unvetted applications without seeking an approval from the system administrators. Any system vulnerability of high risk caused by such installation will result in account dispension immediately.  
-
--  Researchers should not post any sensitive infrastructural information (e.g. server names, credentials) to external newsgroups, social media, other types of third-party individuals, websites applications, public forums without authority.
-
--  Always stop instance when not using it for cost optimization. Sagemaker instances have an auto-shutdown capability, but not the other workspace types (i.e., Linux and Windows). An auto-stop features has been developed to stop the workspace is CPU usage is below 5% for 1 hour. 
-
--  Avoid accessing workspace from “Public networks” such as those in airports and coffee shops, because these networks often have little or no security.
-
-***************************************************
 
 # Use R/Rstuio on Windows Workspace
 It will be as simple as running R/Rtusio on your own Windows by double clicking the application logo on your virtual machine desktop. 
@@ -212,7 +164,7 @@ It will be as simple as running R/Rtusio on your own Windows by double clicking 
 ## Step 1: Validate ODBC Driver Installation
 An ODBC driver have been pre-installed in your windows system. Click “start” button and type “ODBC”, you should be able to see two "ODBC Data Share Administrator" applications as shown below. Please make sure to select the **"64-bit" version** (the 32-bit version doesn't support snowflake driver). 
 
-![odbc-app](res/img/odbc-app.png)
+![image](https://user-images.githubusercontent.com/73365776/234327436-1f414b6c-1507-470a-8909-330f506210a0.png)
 
 ## Step 2: Configure ODBC Driver
 To configure the ODBC driver in a Windows environment, follow the next steps described in [this post](https://docs.snowflake.com/en/user-guide/odbc-windows.html#step-2-configure-the-odbc-driver) to create the ODBC DSN and test if the ODBC DSN is working fine with the following parameters:
@@ -224,8 +176,8 @@ To configure the ODBC driver in a Windows environment, follow the next steps des
 4.  Server:[snowflake_account_name].us-east-2.aws.snowflakecomputing.com
 5.  Database: e.g., NEXTGEN_MUIRB######, DEIDENTIFIED_PCORNET_CDM
 6.  Schema: e.g., CDM_2022_MAY
-7.  Warehouse: e.g., NEXTGEN_WH, ANALYTICS_WH
-8.  Role: e.g.,NEXTGEN_MUIRB######, ANALYTICS
+7.  Warehouse: e.g., NEXTGEN_MUIRB_WH
+8.  Role: e.g.,NEXTGEN_MUIRB######
 9.  Tracing: 6
 ```
 Note: once your snowflake has been activated, the `[snowflake_account_name]` can be found from the url link to snowflake log-in page.  
@@ -384,8 +336,53 @@ ctx = snowflake.connector.connect(
 
 With MFA set up on the snowflake side, a Duo push will automatically be triggered. Please make sure to accept the connection.  
 
+************************************************
 
-***************************************************************
+### Whitelist IP Addresses
+If you want to work on the same workspace but from different location (thus different IP address), you will need to whitelist your new IP address using the `Edit CIDRs` option. To minimize risk, we highly recommend you to always clear up old IP addresses and add current one below launching any workspace. 
+
+![image](https://user-images.githubusercontent.com/73365776/234328452-338c7d30-8fe0-42e8-b05b-dbaf40132cc4.png))
+
+**!!Please follow the best practice and only access your workspace from “Domain networks” (such as a workplace network) or “Private networks” (such as your home or work networks)!!**
+
+### Stop a Workspace
+Go to `Workspace` page from sidebar and stop the unused workspace to minimize costs. You can always re-start the workspace, which only takes less than 1 minute.
+
+![image](https://user-images.githubusercontent.com/73365776/234328503-98d48e6e-c236-4447-90cc-0a86ee69aef0.png)
+
+### Terminate a Workspace
+Go to `Workspace` page from sidebar and terminate the workspace that you will never use or want to destroy. **Please note that the terminated workspace cannot be recovered, except for data saved on D: (data) drive when workspace was created with association to a study.**
+
+![image](https://user-images.githubusercontent.com/73365776/234328532-68c59fcf-6986-4bed-8c84-178f84efddf7.png)
+
+### Study Data Sync Verification
+For workspaces which are "fully synced" there is a background application that handles keeping the data on the workspace study drive backed up into the corresponding study S3 bucket/folder.  For very large files, this can take extended time and the probability exists that a sync will get interrupted by a workspace shutdown before the disk to bucket sync can complete.  
+  
+To compare and verify study data between the cloud bucket and a workspace sync drive:  
+  
+1. Within your Service Workbench workspace, log in to https://aws.nextgenbmi.umsystem.edu  
+2. Navigate to your study entry under the Studies sidebar entry  
+3. Expand the Files list under your study, to review the file entries and sizes, and compare them to the files under the study drive (typically D:)  
+4. If there are any discrepancies, you can use the Upload Files button within the SWB web interface to manually back up any files that have not synchronized.
+
+************************************************
+
+## Standard Operating Procedure (SOP)
+
+-   No cell (e.g. admittances, discharges, patients, services) 10 or less may be displayed outside of the provisioned AWS computing environment. Also, no use of percentages or other mathematical formulas may be used if they result in the display of a cell 10 or less.
+
+-   Researchers should not download, copy and paste, or transmit any raw data (i.e. patient-level or encounter-level identifiers in conjunction with medical records) off of the provisioned AWS computing environment. Patient-level or encounter-level identifiers includes: patient number, encounter number, a combination of any characteristics that could uniquely identify the individual subject.
+
+- Researchers should not install any unvetted applications without seeking an approval from the system administrators. Any system vulnerability of high risk caused by such installation will result in account dispension immediately.  
+
+-  Researchers should not post any sensitive infrastructural information (e.g. server names, credentials) to external newsgroups, social media, other types of third-party individuals, websites applications, public forums without authority.
+
+-  Always stop instance when not using it for cost optimization. Sagemaker instances have an auto-shutdown capability, but not the other workspace types (i.e., Linux and Windows). An auto-stop features has been developed to stop the workspace is CPU usage is below 5% for 1 hour. 
+
+-  Avoid accessing workspace from “Public networks” such as those in airports and coffee shops, because these networks often have little or no security.
+
+***************************************************
+
 
 # References
 - [PCORnet Common Data Model site](https://pcornet.org/data-driven-common-model/): includes full details about PCORnet CDM schema
