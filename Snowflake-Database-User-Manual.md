@@ -3,6 +3,7 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 
 > https://jl41563.us-east-2.aws.snowflakecomputing.com/
 
+### _Disclaimer: End users should not download row level data on to their local desktop._
 *******************************************************************************
 
 # Snowflake Web Interface
