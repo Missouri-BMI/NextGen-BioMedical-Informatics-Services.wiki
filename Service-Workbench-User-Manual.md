@@ -62,7 +62,7 @@ We have pre-configured the following 6 templated workspace types for research us
     - Windows Virtual Machine with SAS 9.4 (enterprise license) preinstalled ("EC2-Special-SAS")
     - Windows Virtual Machine with [CLAMP](https://clamp.uth.edu/) Software preinstalled ("EC2-Special-CLAMP")
     
-A complete list of configuration details and softwares installed for each workspace type can be found in the _[Service Workbench Workspace Types](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/)_ wiki page. 
+A complete list of configuration details and softwares installed for each workspace type can be found in the _[Service Workbench Workspace Types](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Service-Workbench-Workspace-Types)_ wiki page. 
 
 ### Launch a Workspace
 There are currently three types of workspace that can be launched for any study. For each workspace type, we provisioned multipled types of instances with different levels of memory and computational power. It is always highly recommended to deploy a workspace under a study for presistent storage: 
