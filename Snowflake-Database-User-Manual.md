@@ -17,7 +17,7 @@ There are two Snowflake web interface available to use:
 
 Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile. In near future, this classic console will be obsolete and replaced by the Snowsight interface. 
 
-![snowflake-snowsight-set-default-console](res/img/snowflake-snowsight-set-default-console.png)
+<img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234342087-94cb38b8-1451-4a21-a12b-ced7d30a1830.png">
 
 ***************************************************************************
 
