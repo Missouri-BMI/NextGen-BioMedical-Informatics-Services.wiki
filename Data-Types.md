@@ -1,5 +1,3 @@
-# Data Types 
-
 * Aggregated Data Set: The aggregated dataset consists of summary statistics and does not contain row level patient data. Such dataset is considered de-identified information. 
 * De-Identified Data Set: De-identified Data Set is created in accordance with the requirements for de-identification of Protected Health Information under 45 CFR §164.514(b). 
 * Limited Data Set: Limited Data Set is created based on 45 CFR §164.514(e). 
