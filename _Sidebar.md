@@ -3,7 +3,7 @@
 * [AWS Service Workbench User Manual](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Service-Workbench-User-Manual)
 * [Types of Service Workspaces](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Service-Workbench-Workspace-Types)
 
-** NextGen BMI Research Database **
+**NextGen BMI Research Database**
 * [Data Dictionary](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
 * [Data Sources](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
 * [Date Shifting](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/NextGen-BMI--Research-Database)
