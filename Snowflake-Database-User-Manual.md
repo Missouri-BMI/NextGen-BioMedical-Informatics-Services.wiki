@@ -35,17 +35,14 @@ An acctivation email should be sent to your registering email account with instr
   <img src="https://user-images.githubusercontent.com/73365776/234335029-dabdaba2-0976-44ec-8406-8172fa2b57db.png">
 </p>
 
+Or the Snowsight interface: 
+
 In snow sight you can find the settings under your name at top right corner. 
 
 <p align="center">
 <img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234342468-078dbaf6-886f-40d6-8db0-c19e332b4058.png">
 </p>
 
-Or the Snowsight interface: 
-
-<p align="center">
-  <img src="res/img/snowflake-snowsight-mfa.png">
-</p>
 
 ```
 [Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
