@@ -1,4 +1,4 @@
-# Data Sources: 
+# Data Sources
 
 Data Source | Description| Access allowed to:
 -- | -- | --
