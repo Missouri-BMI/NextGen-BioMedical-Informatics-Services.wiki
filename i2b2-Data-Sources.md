@@ -9,8 +9,4 @@ Social Security Death Master File | The Death Master File (DMF) from the Social 
 MUHC Cerner CoPathPlus | MUHC Anatomical Pathology Data | MU - Columbia & UMKC
 MUHC Outpatient Pharmacy Dispensing System | MUHC Outpatient Pharmacy Data | MU - Columbia & UMKC
 
-# Date Shifting 
 
-We will preserve the relationship between care encounters but randomly shifted dates. The presented date may be up to 365 days before the actual date of service. The dates are shifted backwards up to 365 days in increments of seven (one week). A patient has the same shift value across all dates to maintain temporal relationship within the patient’s record. The algorithm shifts date for the same individual the same number of days; thus, preserving relationship between care encounters supporting studies requiring longitudinal aspect of clinical observations. 
-
-# Harvest Table 
