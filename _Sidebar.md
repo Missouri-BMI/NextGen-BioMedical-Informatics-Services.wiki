@@ -5,4 +5,9 @@
 
 ** NextGen BMI Research Database **
 * [Introduction](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Our-Research-Database)
-* [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
+
+
+**i2b2**
+* [About and Ontology](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
+* [Release Notes](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
+
