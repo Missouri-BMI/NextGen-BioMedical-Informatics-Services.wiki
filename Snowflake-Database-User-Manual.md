@@ -9,7 +9,7 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 There are two Snowflake web interface available to use:  
 - Classic (default): when you first log in to snowflake, you may land on the Classic console: 
 
-![Screenshot 2023-04-25 at 10 53 14 AM](https://user-images.githubusercontent.com/73365776/234334675-1c461332-e4cf-4289-ac5f-0ef5caf899fd.png)
+![image](https://user-images.githubusercontent.com/73365776/234335879-b3bab767-76db-417a-8462-2931acf0485e.png)
 
 - Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again):
 
