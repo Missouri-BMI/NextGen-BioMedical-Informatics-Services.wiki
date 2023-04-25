@@ -20,7 +20,7 @@ You should be able to see the following landing page and log into the service wo
 After successfully loggin in, the home page of your AWS SWB space looks like the following with 4 sub-sections found on the sidebar: 
 
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png">
+  <img src="https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png">
 </p>
 
 - Dashboard: default home page to show your computational spending over the past 30 days
@@ -35,17 +35,23 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 ## What is a Study? 
 A **Study** is a mechanism **creating a shared and persistent storage space (i.e. s3 bucket)** accessible by multiple workspaces and/or multiple users. However, you may skip the study creation study to start a stand-alone workspace. But note that the stand-alone workspace will only have non-persistent storage (i.e. ephemeral storage), which will cannot be recovered if your workspace gets terminated on purpose or due to other system issue. There are two types of study: **My Study** and **Organization Study**. 
 
-![image](https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png">
+</p> 
 
 **My Study** creates an individual study data storage space which is only visible to the creator. Following the steps show in the figure below to create a My Study.
 
 **Organization Study** creates a shared study data storage space accessible by multiple approved users to collaborate. **Most of the time, SWB administrators should have pre-created an Organization Study for you based on your request.** However,you may still create your organizaion study if needed, which may require additional parameters as shown below: 
 
-![image](https://user-images.githubusercontent.com/73365776/234324513-bc2a293c-1c5e-47c3-8d86-36c3d2e054b7.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234324513-bc2a293c-1c5e-47c3-8d86-36c3d2e054b7.png">
+</p>
 
 There are three pre-defined roles can be used to manage an organization study: “admin”, “read-write”, and ”read-only”. Please note that only existing and active SWB users can be added from a pre-populated list. If someone you want to add can not be found, please email < [inforamtics@health.missouri.edu](mailto:inforamtics@health.missouri.edu)> for support. 
 
-![image](https://user-images.githubusercontent.com/73365776/234324749-b5f41116-d12b-4d21-a7da-ccd4a94f3ae3.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234324749-b5f41116-d12b-4d21-a7da-ccd4a94f3ae3.png"
+</p>
 
 ## What is a Workspace? 
 A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. There are two ways to create your workspace:
@@ -55,8 +61,13 @@ OR
 
 We have pre-configured the following 6 templated workspace types for research use, 3 standard workspaces for general use and 2 specialized workspace with licensed software: 
 
-![image](https://user-images.githubusercontent.com/73365776/234325144-f6d2d9db-71e2-49da-a042-59b20cc42234.png)
-![image](https://user-images.githubusercontent.com/73365776/234325206-0a42444a-7a90-4d52-9d29-8ebacfb86319.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234325144-f6d2d9db-71e2-49da-a042-59b20cc42234.png"
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234325206-0a42444a-7a90-4d52-9d29-8ebacfb86319.png"
+</p>
 
 - Standard workspace types include:
     - Windows Virtual Machine ("EC2-Windows")
