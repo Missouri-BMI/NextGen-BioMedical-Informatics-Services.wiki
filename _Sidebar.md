@@ -9,5 +9,5 @@
 
 **i2b2**
 * [About and Ontology](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
-* [Release Notes](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
+* [Release Notes](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Release-Notes)
 
