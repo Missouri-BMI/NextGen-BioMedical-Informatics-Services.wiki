@@ -155,7 +155,7 @@ ssh -CY -i "[path-to-ssh-key].pem" ec2-user@[public-host]
 
 Note that the `[path-to-ssh-key]` is by default at `/home/mobaxterm/.ssh/(keyname)`, but can be different if you have the ssh key saved in a different directory. This will securely connect you to your AWS Linux workspace over an SSH tunnel with X11 Forwarding configured, so any graphical applications you run will display in your local MobaXterm environment.
 
-
+***************************************
 
 # Use R/Rstuio on Windows Workspace
 It will be as simple as running R/Rtusio on your own Windows by double clicking the application logo on your virtual machine desktop. 
@@ -387,3 +387,4 @@ To compare and verify study data between the cloud bucket and a workspace sync d
 # References
 - [PCORnet Common Data Model site](https://pcornet.org/data-driven-common-model/): includes full details about PCORnet CDM schema
 - [AWS service workbench User Guide](https://github.com/awslabs/service-workbench-on-aws/blob/mainline/docs/Service_Workbench_Post_Deployment_Guide.pdf): this is the service workbench user guide provided by AWS
+***
