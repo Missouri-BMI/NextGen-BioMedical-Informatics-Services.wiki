@@ -11,7 +11,7 @@ Upon approval of account request, an AWS user account will be created for you. A
 You should be able to see the following landing page and log into the service workbench portal with your AWS credentials and MFA. Make sure to bookmark the above url for recurrent visits. 
 
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/73365776/234323190-349fb10c-cc82-49fc-b145-beda917b19d4.png">
+  <img src="https://user-images.githubusercontent.com/73365776/234323190-349fb10c-cc82-49fc-b145-beda917b19d4.png">
 </p>
 
 
