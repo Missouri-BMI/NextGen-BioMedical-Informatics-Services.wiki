@@ -10,31 +10,42 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 There are two Snowflake web interface available to use:  
 - Classic (default): when you first log in to snowflake, you may land on the Classic console: 
 
-![image](https://user-images.githubusercontent.com/73365776/234335879-b3bab767-76db-417a-8462-2931acf0485e.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234335879-b3bab767-76db-417a-8462-2931acf0485e.png">
+</p>
 
 - Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again):
 
-![image](https://user-images.githubusercontent.com/73365776/234334882-42a35db4-78f2-4b7b-aeb3-9635a814450b.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234334882-42a35db4-78f2-4b7b-aeb3-9635a814450b.png">
+</p>
 
 Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile. In near future, this classic console will be obsolete and replaced by the Snowsight interface. 
 
-<img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234343107-a6c4c8b5-d4b4-47c9-adab-bf671e35f2d7.png">
+<p align="center">
+  <img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234343107-a6c4c8b5-d4b4-47c9-adab-bf671e35f2d7.png">
+</p>
 
 ***************************************************************************
 
 # Account Activation and MFA setup
 An acctivation email should be sent to your registering email account with instructions on setting up password and multi-factor authentication (MFA). Snowflake allow any user to self-enroll in MFA, which can be completed through the classic web interface:  
 
-![image](https://user-images.githubusercontent.com/73365776/234335029-dabdaba2-0976-44ec-8406-8172fa2b57db.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234335029-dabdaba2-0976-44ec-8406-8172fa2b57db.png">
+</p>
 
 In snow sight you can find the settings under your name at top right corner. 
 
+<p align="center">
 <img width="647" alt="image" src="https://user-images.githubusercontent.com/73365776/234342468-078dbaf6-886f-40d6-8db0-c19e332b4058.png">
-
+</p>
 
 Or the Snowsight interface: 
 
-![snowflake-snowsight-mfa](res/img/snowflake-snowsight-mfa.png)
+<p align="center">
+  <img src="res/img/snowflake-snowsight-mfa.png">
+</p>
 
 ```
 [Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
@@ -50,7 +61,10 @@ Snowflake uses roles to manage user access to different application component, d
 
 *Switch Role at account level*
 
-![snowflake-snowsight-worksheet-setup](res/img/snowflake-snowsight-worksheet-setup.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234381969-4a4dadf1-eabb-4f3c-a2db-c24169581fc6.png">
+</p>
+
 
 *Switch Role at worksheet level*                
 
@@ -71,7 +85,9 @@ A virtual warehouse, often referred to simply as a “`warehouse`”, is a clust
 ## Database, Schema, Table/View
 Databases and schemas are used to organize data stored in Snowflake:
 
-![image](https://user-images.githubusercontent.com/73365776/234335207-f021a870-52b9-487d-87a2-8a64cb9e55e5.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73365776/234335207-f021a870-52b9-487d-87a2-8a64cb9e55e5.png">
+</p>
 
 - A database is a logical grouping of schemas. Each database belongs to a single Snowflake account.
 - A schema is a logical grouping of database objects (tables, views, etc.). Each schema MUST belong to a single database (or, you won't be able to create schema without an existing database)
