@@ -1,3 +1,4 @@
 ## NextGen Outback powered by the PCORnet Common Data Model
 
 The NextGen Outback is a clinical data repository that stages data from electronic health records, billing systems, registries and other resources such as genomic results. This data is then transformed into the non-proprietary [PCORnet Common Data Model](https://pcornet.org/data/) that is aligned with terminology standards to allow you to conduct multicenter research studies and advance reproducible research. By developing against the PCORnet CDM you can then disseminate your analyses or study inclusion criteria across regional and national research networks. Depending on your research protocol, we can provide access to de-identified, limited data sets or identifiable data and can conduct privacy preserving record linkage. We can also integrate additional data from current source systems or stage data sources from your research program (BYOD).
+
