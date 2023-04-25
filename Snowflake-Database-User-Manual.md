@@ -9,11 +9,11 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 There are two Snowflake web interface available to use:  
 - Classic (default): when you first log in to snowflake, you may land on the Classic console: 
 
-![snowflake-classic-worksheet](res/img/snowflake-classic-worksheet.PNG)
+![Screenshot 2023-04-25 at 10 53 14 AM](https://user-images.githubusercontent.com/73365776/234334675-1c461332-e4cf-4289-ac5f-0ef5caf899fd.png)
 
 - Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again):
 
-![snowflake-snowsight-worksheet](res/img/snowflake-snowsight-worksheet.PNG)
+![image](https://user-images.githubusercontent.com/73365776/234334882-42a35db4-78f2-4b7b-aeb3-9635a814450b.png)
 
 Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile. In near future, this classic console will be obsolete and replaced by the Snowsight interface. 
 
@@ -24,7 +24,7 @@ Once switching over, you will be asked to set Snowsight console as your default 
 # Account Activation and MFA setup
 An acctivation email should be sent to your registering email account with instructions on setting up password and multi-factor authentication (MFA). Snowflake allow any user to self-enroll in MFA, which can be completed through the classic web interface:  
 
-![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
+![image](https://user-images.githubusercontent.com/73365776/234335029-dabdaba2-0976-44ec-8406-8172fa2b57db.png)
 
 Or the Snowsight interface: 
 
@@ -60,22 +60,20 @@ use role PUBLIC; -- change to PUBLIC role
 Snowflake provides the following classes of objects for managing storage and computing resources: 
 
 ## Warehouse
-A virtual warehouse, often referred to simply as a “`warehouse`”, is a cluster of compute resources in Snowflake. A pre-defined standardized warehouse (`GROUSE_WH`) is usually assigned to all users at beginning. But we can always offer more powerful warehouse to accommodate escalating computing needs.  
+A virtual warehouse, often referred to simply as a “`warehouse`”, is a cluster of compute resources in Snowflake. A pre-defined standardized warehouse (`NEXTGENIRB#_WH`) is usually assigned to all users at beginning. But we can always offer more powerful warehouse to accommodate escalating computing needs.  
 
 ## Database, Schema, Table/View
 Databases and schemas are used to organize data stored in Snowflake:
 
-![snowflake-storage-object](res/img/snowflake-storage-object.png)
+![image](https://user-images.githubusercontent.com/73365776/234335207-f021a870-52b9-487d-87a2-8a64cb9e55e5.png)
 
 - A database is a logical grouping of schemas. Each database belongs to a single Snowflake account.
 - A schema is a logical grouping of database objects (tables, views, etc.). Each schema MUST belong to a single database (or, you won't be able to create schema without an existing database)
 - Tables and views are the primary objects created and maintained in database schemas. Each table or view MUST belong to a single schema (or, you won't be able to create table without an existing schema). 
 
-Source data catalogs linked below contains more details on all data views contained in GROUSE: 
+Source data catalogs linked below contains more details on all data views contained in Outback: 
 
 > [GROUSE Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog)
-
-However, you may only have access to a subset of them depending on which sites have agreed to provide data to support your study as summaried in corresponding DROC request. 
 
 ************************************************************************************
 
