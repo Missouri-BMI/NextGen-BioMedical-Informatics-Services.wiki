@@ -38,13 +38,15 @@ Raw_pat_pref_language_spoken |
 * A break in insurance coverage of at least one day or a change in the chart abstraction flag should generate a new record.
 * The ENROLLMENT table provides an important analytic basis for identifying periods during which medical care should be observed, for calculating person-time, and for inferring the meaning of unobserved care (i.e., if care is not observed, it likely did not happen). The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. If these attributes have been updated in the patient record, please use the most recent value.
 ### Columns: 
-* Patid
-* Enr_start_date
-* Enr_end_date
-* Chart
-* Enr_basis
-* Raw_chart
-* Raw_basis
+| Field | Data Completeness |
+|-------|------------------|
+| Patid |                  |
+| Enr_start_date |                  |
+| Enr_end_date |                  |
+| Chart |                  |
+| Enr_basis |                  |
+| Raw_chart |                  |
+| Raw_basis |                  |
 
 ## Encounter
 ### Guidance: 
