@@ -14,10 +14,10 @@ The DEMOGRAPHIC table contains one record per patient.
 ### Columns: 
 Column Name | Data Completeness
 -- | -- 
-Patid | 
-Birth_date |
+Patid | 100%
+Birth_date |100%
 Birth_time |
-Sex |
+Sex |100%
 Sexual_orientation |
 Gender_identity |
 Hispanic |
