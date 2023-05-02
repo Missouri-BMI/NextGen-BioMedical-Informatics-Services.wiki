@@ -12,22 +12,24 @@ The DEMOGRAPHIC table contains one record per patient.
 * The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. 
 * If these attributes have been updated in the patient record, use the most recent value.
 ### Columns: 
-* Patid
-* Birth_date
-* Birth_time
-* Sex
-* Sexual_orientation
-* Gender_identity
-* Hispanic
-* Race
-* Biobank_flag
-* Pat_pref_language_spoken
-* Raw_sex
-* Raw_sexual_orientation
-* Raw_gender_identity
-* Raw_hispanic
-* Raw_race
-* Raw_pat_pref_language_spoken
+Column Name | Data Completeness
+-- | -- 
+Patid | 
+Birth_date |
+Birth_time |
+Sex |
+Sexual_orientation |
+Gender_identity |
+Hispanic |
+Race |
+Biobank_flag |
+Pat_pref_language_spoken |
+Raw_sex |
+Raw_sexual_orientation |
+Raw_gender_identity |
+Raw_hispanic | 
+Raw_race |
+Raw_pat_pref_language_spoken |
 
 ## Enrollment
 ### Guidance: 
