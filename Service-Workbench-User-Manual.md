@@ -278,7 +278,6 @@ A %let statement in SAS allows a value to be assigned to an &variable for use la
 For example, consider a file named “login.sas”, which contains three %let statements. The contents of this file look like: 
 ```
 %let myuser = %str(myusername);
-%let mypw = %str(mypassword);
 %let myserver = %str(myservername); 
 ```
 
@@ -288,11 +287,14 @@ These statements create three variables, &myuser, &mypw, and &myserver, which ca
 ```
 at the beginning of a program creates the three variables within that program. Later in the program these variables can be used by the command
 ```
-libname snowflake snow server=”&myserver” ….
-```
-This command acts as if the code read 
-```
-libname snowflake snow server=”myservername” ….
+libname pcordata snow
+   server= "&SERVER."
+   user=&UID
+   role=&ROLE
+   warehouse=&WAREHOUSE
+   db=&DATABASE
+   schema = &SCHEMA
+   conopts='authenticator=externalbrowser';
 ```
 
 This has two desirable properties: first, it masks the actual value of username/password when this code is shared with other users and second, it allows changes to this value to be made in a single location, rather than needing to occur each time the information is required. Using login files and &variables in this manner even permits different users to share code, simply by having each user create their own login file.
@@ -311,7 +313,7 @@ Note that the double quotation marks around the directory are needed to ensure t
 
 When connecting to another data source, a keyword is required by the libname statement is to indicate the type of data in the library. SAS has interfaces to many different types of data including Excel files, Microsoft SQL Server, Oracle, PostgreSQL, and Snowflake databases and many other databases. You can run the following libname statement for connecting to Snowflake and point to the target schema you want to query from:
 ```
-libname indata snow server="&myserverID" user="&mysnowuser" password="&mysnowpw" 
+libname indata snow server="&myserverID" user="&mysnowuser" password="" 
 warehouse=<your snowflake data warehouse> database=<your snowflake database> 
 role=<your snowflake role> SCHEMA=<your snowflake target schema> 
 ACCESS=READONLY readbuff=32000 insertbuff=32000 dbcommit=0;
