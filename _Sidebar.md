@@ -7,7 +7,7 @@
 * [Data Dictionary](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Dictionary)
 * [Data Sources](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Sources)
 * [Date Shifting](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Date-Shifting)
-* [Types of DataSet](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Types)
+* [Types of DataSets](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Types)
 
 **i2b2**
 * [About and Ontology](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/i2b2-Ontology)
