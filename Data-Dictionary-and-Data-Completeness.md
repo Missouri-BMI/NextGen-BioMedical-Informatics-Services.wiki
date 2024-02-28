@@ -1,5 +1,3 @@
-# Tables and Columns Information
-
 ## Table: CONDITION
 | COLUMN_NAME             | DATA_TYPE | COMPLETENESS_PERCENTAGE |
 |-------------------------|-----------|-------------------------|
