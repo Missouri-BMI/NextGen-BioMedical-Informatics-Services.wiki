@@ -12,7 +12,6 @@ The DEMOGRAPHIC table contains one record per patient.
 * The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. 
 * If these attributes have been updated in the patient record, use the most recent value.
 ### Columns: 
-# Table Completeness Data
 
 | COLUMN_NAME                  | DATA_TYPE | COMPLETENESS_PERCENTAGE |
 |------------------------------|-----------|-------------------------|
