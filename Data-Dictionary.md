@@ -11,27 +11,6 @@ The DEMOGRAPHIC table contains one record per patient.
 ### Guidance: 
 * The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. 
 * If these attributes have been updated in the patient record, use the most recent value.
-### Columns: 
-
-| COLUMN_NAME                  | DATA_TYPE | COMPLETENESS_PERCENTAGE |
-|------------------------------|-----------|-------------------------|
-| PATID                        | TEXT      | 100                     |
-| BIRTH_DATE                   | DATE      | 99.6                    |
-| BIRTH_TIME                   | TIME      | 99.6                    |
-| SEX                          | TEXT      | 99.26                   |
-| SEXUAL_ORIENTATION           | TEXT      | 0                       |
-| GENDER_IDENTITY              | TEXT      | 0                       |
-| HISPANIC                     | TEXT      | 51.38                   |
-| RACE                         | TEXT      | 68.45                   |
-| BIOBANK_FLAG                 | TEXT      | 0                       |
-| PAT_PREF_LANGUAGE_SPOKEN     | TEXT      | 47.56                   |
-| RAW_SEX                      | TEXT      | 99.6                    |
-| RAW_SEXUAL_ORIENTATION       | TEXT      | 0                       |
-| RAW_GENDER_IDENTITY          | TEXT      | 0                       |
-| RAW_HISPANIC                 | TEXT      | 51.38                   |
-| RAW_RACE                     | TEXT      | 68.45                   |
-| RAW_PAT_PREF_LANGUAGE_SPOKEN | TEXT      | 48.4                    |
-
 
 ## Enrollment
 ### Guidance: 
@@ -39,16 +18,6 @@ The DEMOGRAPHIC table contains one record per patient.
 * Members with medical insurance coverage, with or without drug coverage, or should be included. If a patient has both medical and drug coverage, create the appropriate enrollment records for each.
 * A break in insurance coverage of at least one day or a change in the chart abstraction flag should generate a new record.
 * The ENROLLMENT table provides an important analytic basis for identifying periods during which medical care should be observed, for calculating person-time, and for inferring the meaning of unobserved care (i.e., if care is not observed, it likely did not happen). The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. If these attributes have been updated in the patient record, please use the most recent value.
-### Columns: 
-| Field | Data Completeness |
-|-------|------------------|
-| Patid |                  |
-| Enr_start_date |                  |
-| Enr_end_date |                  |
-| Chart |                  |
-| Enr_basis |                  |
-| Raw_chart |                  |
-| Raw_basis |                  |
 
 ## Encounter
 ### Guidance: 
@@ -60,38 +29,6 @@ The DEMOGRAPHIC table contains one record per patient.
 * Although “Expired” is represented in both DISCHARGE_DISPOSITION and DISCHARGE_STATUS, this overlap represents the reality that both fields are captured in hospital data systems but with variation in how each field is populated.
 * Do not include scheduled encounters.
 * Partners should ensure that “administrative” encounters (e.g., e-mail, phone, documentation-only), are coded to the appropriate encounter type, which is typically “OA” for outpatient visits.
-### Columns:
-* Patid
-* Encounterid
-* Admit_date
-* Admit_time
-* Discharge_date
-* Discharge_time
-* Providerid
-* Facility_location
-* Enc_type
-* Facilityid
-* Discharge_disposition
-* Discharge_status
-* Drg
-* Drg_type
-* Admitting_source
-* Payer_type_primary
-* Payer_type_secondary
-* Facility_type
-* Raw_siteid
-* Raw_enc_type
-* Raw_discharge_disposition
-* Raw_discharge_status
-* Raw_drg_type
-* Raw_admitting_source
-* Raw_facility_type
-* Raw_payer_type_primary
-* Raw_payer_name_primary
-* Raw_payer_id_primary
-* Raw_payer_type_secondary
-* Raw_payer_name_secondary
-* Raw_payer_id_secondary
 
 ## Diagnosis
 ### Guidance: 
@@ -103,25 +40,6 @@ The DEMOGRAPHIC table contains one record per patient.
 * Diagnoses are often only related to the treatment of the patient during the specific encounter. Chronic conditions that are not be pertinent to the treatment of a specific encounter, for example, would not be expected to be present.
 * If a local vocabulary is used, but cannot be mapped to a standard vocabulary such as ICD-9-CM, DX_TYPE should be populated as “Other” and the local value stored in DX. If the local value can be mapped to a standard vocabulary, follow the guidance around the population of Raw fields (General Guidance #1).
 * Partners should continue to populate ADMIT_DATE, even if they are populating DX_DATE. Analyses may leverage either date, or both. DX_DATE can be particularly useful for identifying diagnoses or conditions that might have developed over the course of a long inpatient encounter
-### Columns:
-* Diagnosisid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Dx
-* Dx_type
-* Dx_source
-* Dx_origin
-* Pdx
-* Dx_poa
-* Raw_dx
-* Raw_dx_type
-* Raw_dx_source
-* Raw_pdx
-* Raw_dx_poa
-* Dx_date
 
 ## Procedures
 ### Guidance: 
@@ -135,21 +53,6 @@ The DEMOGRAPHIC table contains one record per patient.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Vital
 ### Guidance: 
@@ -159,31 +62,7 @@ The DEMOGRAPHIC table contains one record per patient.
 * If a partner has access to vital signs that are sourced from a device feed, they should make an assessment about data volume before including these measures, particularly if multiple readings per day are present for a large percentage of their population. Measures should not be averaged or aggregated.
 * For healthcare device data sources: If multiple readings are available and the volume of data is judged by the data partner to be too burdensome for inclusion, using the set of values that were recorded directly in the medical record is preferred over any algorithmic selection process.
 * For personal device data sources: If multiple readings are available and the volume of data is judged by the data partner to be too high for inclusion, the project/study leadership should define a method for selecting individual measurements. 
-### Columns: 
-* Patid
-* Encounterid
-* Measure_date
-* Measure_time
-* Vital_source
-* Ht
-* Wt
-* Diastolic
-* Systolic
-* Original_bmi
-* Bp_position
-* Smoking
-* Tobacco
-* Tobacco_type
-* Raw_vital_source
-* Raw_ht
-* Raw_wt
-* Raw_diastolic
-* Raw_systolic
-* Raw_bp_position
-* Raw_smoking
-* Raw_tobacco
-* Raw_tobacco_type
-* Vitalid
+
 
 ## Dispensing
 ### Guidance: 
@@ -193,22 +72,7 @@ The DEMOGRAPHIC table contains one record per patient.
 * Administered medications should NOT be stored in this table. They should be stored in the MED_ADMIN table. Evidence of medications administered in outpatient settings, such as infusions given in medical practices, or those administered in an inpatient setting may be present in the PROCEDURES table if that level of detail is available in the source procedure data.
 * Rollback transactions and other adjustments that are indicative of a dispensing being canceled or not picked up by the member should be processed (removed) before populating this table. This may be handled differently by Data Partners and may be affected by billing cycles.
 * In the uncommon situation where one NDC is dispensed more than once for a given patient on a given day, it is acceptable to combine the values from the multiple dispensings for days supply and number of units.
-### Columns: 
-* Dispensingid
-* Patid
-* Prescribingid
-* Dispense_date
-* NDC
-* Dispense_source
-* Dispense_sup
-* Dispense_amt
-* Dispense_dose_disp
-* Dispense_dose_disp_unit
-* Dispense_route
-* Raw_ndc
-* Raw_dispense_dose_disp
-* Raw_dispense_dose_disp_unit
-* Raw_dispense_route
+
 
 ## Lab Result CM
 ### Guidance: 
@@ -221,61 +85,12 @@ The DEMOGRAPHIC table contains one record per patient.
 * Units of measure – A given LOINC code may have many acceptable units of measure. If the RESULT_UNIT field is not populated, it may not be possible to use a result analytically.
 * Verifying LOINC mappings – At most health systems, laboratory results are typically not associated with a LOINC code at the time they are generated but are assigned a code after the fact. In order to verify that the LOINC code has been appropriately assigned, the PCORnet Coordinating Center will verify that the metadata associated with the result, such as SPECIMEN_SOURCE and RESULT_UNIT, are valid options. Partners should ensure that these fields are populated. Do not derive these values based on metadata associated with the selected LOINC code.
 * Titers – titer results that are returned as ratios (e.g., 1:4) should be stored in the RESULT_QUAL field even if these ratios are not explicitly enumerated in the QUAL valueset. Beginning in CDMv6.1, data model conformance checks for RESULT_QUAL will include the enumerated list and text strings of [X]:[Y] as acceptable values.
-### Columns: 
-* Lab_result_cm_id
-* Patid
-* Encounterid
-* Specimen_source
-* Lab_loinc
-* Lab_result_source
-* Lab_loinc_source
-* Priority
-* Result_loc
-* Lab_px
-* Lab_px_type
-* Lab_order_date
-* Specimen_date
-* Specimen_time
-* Result_date
-* Result_time
-* Result_qual
-* Result_snomed
-* Result_num
-* Result_modifier
-* Result_unit
-* Norm_range_low
-* Norm_modifier_low
-* Norm_range_high
-* Norm_modifier_high
-* Abn_ind
-* Raw_lab_name
-* Raw_lab_code
-* Raw_panel
-* Raw_result
-* Raw_unit
-* Raw_order_dept
-* Raw_facility_code
 
 ## Condition 
 ### Guidance: 
 * This table includes both healthcare and non-healthcare settings.
 * Rollback or voided transactions and other adjustments should be processed (removed) before populating this table.
 * These records should NOT be duplicated in the DIAGNOSIS table.
-### Columns: 
-* Conditionid
-* Patid
-* Encounterid
-* Report_date
-* Resolve_date
-* Onset_date
-* Condition_status
-* Condition
-* Condition_type
-* Condition_source
-* Raw_condition_status
-* Raw_condition
-* Raw_condition_type
-* Raw_condition_source
 
 ## Pro CM
 ### Guidance: 
@@ -287,35 +102,7 @@ The DEMOGRAPHIC table contains one record per patient.
 * The PRO_CM table can be used to store the results from questionnaires where the provider or caregiver are providing their interpretation or assessment of the patient’s status. Despite the name, it is not restricted solely to patient-reported outcomes. The table is designed to represent survey-type responses. General observations about patients, however, like pain scores recorded in an inpatient or surgical setting, should be stored in the OBS_CLIN table. See General Guidance #15 for additional details or contact the DRN OC with questions.
 * In general, patient-reported social determinants of health (e.g., food instability) would be expected to be found in this table. However, if partners who are participating in initiatives like the National COVID Cohort Collaborative have already loaded those records into OBS_GEN, it is acceptable for them to remain there.
 * For responses that can be represented as either a number or a text (e.g., a numeric value of 2 corresponds to “rarely” in a value set), the expectation is to store whatever is recorded in the source system. Both should be populated if present, but partners are not expected to derive the other if not. If values are represented based on a sequence number, store the actual value, not the sequence number.
-### Columns: 
-* Patid
-* Encounterid
-* Pro_cm_id
-* Pro_loinc
-* Pro_date
-* Pro_time
-* Pro_type
-* Pro_item_name
-* Pro_item_loinc
-* Pro_response_text
-* Pro_response_num
-* Pro_method
-* Pro_mode
-* Pro_cat
-* Pro_item_version
-* Pro_measure_name
-* Pro_measure_seq
-* Pro_measure_score
-* Pro_measure_theta
-* Pro_measure_scaled_tscore
-* Pro_measure_standard_error
-* Pro_measure_count_scored
-* Pro_measure_loinc
-* Pro_measure_version
-* Pro_item_fullname
-* Pro_item_text
-* Pro_measure_fullname
-* Pro_source
+
 
 ## PCORnet Trial
 ### Guidance: 
@@ -329,39 +116,18 @@ The DEMOGRAPHIC table contains one record per patient.
 * In most cases, trials will be expected to have a trial database that is separate from the CDM
 * Randomization assignment is not included in this table due to the potential for unblinding.
 * PATID is not generally appropriate for use as a PARTICIPANTID because it is not disambiguated across networks.
-### Columns: 
-* Patid
-* Trialid
-* Participantid
-* Trial_siteid
-* Trial_enroll_date
-* Trial_end_date
-* Trial_withdraw_date
-* Trial_invite_code
 
 ## Death
 The DEATH table contains one record per unique combination of PATID and DEATH_SOURCE.
 ### Guidance: 
 * One patient may potentially have multiple records in this table because their death may be reported by different sources.
 * Deaths represented in the ENCOUNTER.DISCHARGE_DISPOSITION and ENCOUNTER.DISCHARGE_STATUS would generally be expected to be present in this table (see field-level guidance for DEATH.DEATH_SOURCE).
-### Columns: 
-* Patid
-* Death_date
-* Death_date_impute
-* Death_source
-* Death_match_confidence
 
 ## Death Cause
 The DEATH_CAUSE table contains one record per unique combination of PATID, DEATH_CAUSE, DEATH_CAUSE_CODE, DEATH_CAUSE_TYPE, and DEATH_CAUSE_SOURCE.
 ### Guidance: 
 * When legacy data have conflicting reports, please make a local determination as to which to use. There is typically a 1-2 year lag in death registry data.
-### Columns: 
-* Patid
-* Death_cause
-* Death_cause_code
-* Death_cause_type
-* Death_cause_source
-* Death_cause_confidence
+
 
 ## Med admin 
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -375,27 +141,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * If a medication mixture contains multiple RXCUIs (e.g., inpatient mixture), each individual medication from the order set should be included as an individual record with a unique MEDADMINID. Each individual medication is expected to have a unique dose.
 * ENCOUNTERID is expected to be present for records in the MED_ADMIN table.
 * For administrations where the amount ordered is listed as a rate (e.g., infusions), if the DOSE/DOSE_UNIT values are specified as a rate, and those fields are stored discretely in your EHR, populate the relevant CDM fields. Assuming that START_DATE/START_TIME and STOP_DATE/STOP_TIME are also populated, it will be possible to compute the rate analytically. Otherwise, leave blank.
-### Columns: 
-* Medadminid
-* Patid
-* Encounterid
-* Prescribingid
-* Medadmin_providerid
-* Medadmin_start_date
-* Medadmin_start_time
-* Medadmin_stop_date
-* Medadmin_stop_time
-* Medadmin_type
-* Medadmin_code
-* Medadmin_dose_admin
-* Medadmin_dose_admin_unit
-* Medadmin_route
-* Medadmin_source
-* Raw_medadmin_med_name
-* Raw_medadmin_code
-* Raw_medadmin_dose_admin
-* Raw_medadmin_dose_admin_unit
-* Raw_medadmin_route
 
 ## Provider
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -410,21 +155,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Obs Clin
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -439,21 +169,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Obs Gen
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -468,21 +183,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Hash Token
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -497,21 +197,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## LDS Address History
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -526,21 +211,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Immunization
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -555,21 +225,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Harvest
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -584,21 +239,6 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
 
 ## Lab History 
 The PROCEDURES table contains one record per PROCEDURESID. 
@@ -613,18 +253,4 @@ The PROCEDURES table contains one record per PROCEDURESID.
 * DO NOT include records from medication administration sources (e.g., electronic medication administration records) in this table.
 * If possible to determine from the source data, only include procedures that have actually occurred.
 * Inclusion of laboratory orders – If possible, partners should include laboratory orders within the PROCEDURES table to support potential studies of appropriate laboratory monitoring. This includes those orders without a corresponding result in the LAB_RESULT_CM table. Do not include canceled orders.
-### Columns: 
-* Proceduresid
-* Patid
-* Encounterid
-* Enc_type
-* Admit_date
-* Providerid
-* Px_date
-* Px
-* Px_type
-* Px_source
-* Ppx
-* Raw_px
-* Raw_px_type
-* Raw_ppx
+
