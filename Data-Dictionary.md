@@ -12,24 +12,27 @@ The DEMOGRAPHIC table contains one record per patient.
 * The most recently available information should be populated for BIRTH_DATE, SEX, and other characteristics. 
 * If these attributes have been updated in the patient record, use the most recent value.
 ### Columns: 
-Column Name | Data Completeness
--- | -- 
-Patid | 100%
-Birth_date |100%
-Birth_time |
-Sex |100%
-Sexual_orientation |
-Gender_identity |
-Hispanic |
-Race |
-Biobank_flag |
-Pat_pref_language_spoken |
-Raw_sex |
-Raw_sexual_orientation |
-Raw_gender_identity |
-Raw_hispanic | 
-Raw_race |
-Raw_pat_pref_language_spoken |
+# Table Completeness Data
+
+| COLUMN_NAME                  | DATA_TYPE | COMPLETENESS_PERCENTAGE |
+|------------------------------|-----------|-------------------------|
+| PATID                        | TEXT      | 100                     |
+| BIRTH_DATE                   | DATE      | 99.6                    |
+| BIRTH_TIME                   | TIME      | 99.6                    |
+| SEX                          | TEXT      | 99.26                   |
+| SEXUAL_ORIENTATION           | TEXT      | 0                       |
+| GENDER_IDENTITY              | TEXT      | 0                       |
+| HISPANIC                     | TEXT      | 51.38                   |
+| RACE                         | TEXT      | 68.45                   |
+| BIOBANK_FLAG                 | TEXT      | 0                       |
+| PAT_PREF_LANGUAGE_SPOKEN     | TEXT      | 47.56                   |
+| RAW_SEX                      | TEXT      | 99.6                    |
+| RAW_SEXUAL_ORIENTATION       | TEXT      | 0                       |
+| RAW_GENDER_IDENTITY          | TEXT      | 0                       |
+| RAW_HISPANIC                 | TEXT      | 51.38                   |
+| RAW_RACE                     | TEXT      | 68.45                   |
+| RAW_PAT_PREF_LANGUAGE_SPOKEN | TEXT      | 48.4                    |
+
 
 ## Enrollment
 ### Guidance: 
