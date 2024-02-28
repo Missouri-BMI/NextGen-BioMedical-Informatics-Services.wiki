@@ -5,10 +5,11 @@
 
 **NextGen BMI Research Database/ Outback**
 * [Database Guidance](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Database-Guidance)
+* [Types of DataSets](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Types)
 * [Data Dictionary and Data Completeness](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Dictionary-and-data-completeness)
 * [Data Sources](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Sources)
 * [Date Shifting](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Date-Shifting)
-* [Types of DataSets](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Types)
+
 
 
 **i2b2**
