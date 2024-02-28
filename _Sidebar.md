@@ -4,7 +4,7 @@
 * [Types of Service Workspaces](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Service-Workbench-Workspace-Types)
 
 **NextGen BMI Research Database/ Outback**
-* [Data Dictionary](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Dictionary)
+* [Data Dictionary](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Table Creation Guidance)
 * [Data Sources](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Sources)
 * [Date Shifting](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Date-Shifting)
 * [Types of DataSets](https://github.com/Missouri-BMI/NextGen-BioMedical-Informatics-Services/wiki/Data-Types)
