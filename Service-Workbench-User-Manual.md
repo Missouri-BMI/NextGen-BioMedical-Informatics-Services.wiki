@@ -189,13 +189,14 @@ To configure the ODBC driver in a Windows environment, follow the next steps des
 ```
 1.  Data Source: snowflake_cdm
 2.  User: [your snowflake username]
-3.  Password: [your snowflake password]
+3.  Password: leave empty
 4.  Server:[snowflake_account_name].us-east-2.aws.snowflakecomputing.com
 5.  Database: e.g., NEXTGEN_MUIRB######, DEIDENTIFIED_PCORNET_CDM
 6.  Schema: e.g., CDM_2022_MAY
 7.  Warehouse: e.g., NEXTGEN_MUIRB_WH
 8.  Role: e.g.,NEXTGEN_MUIRB######
-9.  Tracing: 6
+9. Authenticator = externalbrowser
+10.  Tracing: 6
 ```
 Note: once your snowflake has been activated, the `[snowflake_account_name]` can be found from the url link to snowflake log-in page.  
 
@@ -207,8 +208,8 @@ You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/i
 ```
 myconn <- DBI::dbConnect(drv = odbc::odbc(),
                          dsn = <your dsn name>,
-                         uid = <your snowflake username>,
-                         pwd = <your snowflake password>)
+                         uid = <your snowflake username>
+                        )
 ```
 
 Alternatively, **as security best practice, you never want to have any of your credentials inline your codes**. To save your credentials as environment variable in R, navigate to `C:\Program Files\R\R-4.1.2\etc`, open file `Rprofile.site` in any text editor or in R and add your credential information with proper comments such as:
@@ -216,8 +217,8 @@ Alternatively, **as security best practice, you never want to have any of your c
 ```
 # add snowflake log-in credentials as environment variables
 Sys.setenv(ODBC_DSN_NAME = 'XXXXX',
-           SNOWFLAKE_USER = 'XXXXXXX',
-           SNOWFLAKE_PWD = 'XXXXXXX')
+           SNOWFLAKE_USER = 'XXXXXXX'
+           )
 ```
 After saving the file, restart R (`.rs.restartR()`), and run `Sys.getenv()` to make sure that the environment variables are successfully loaded. You can then make the database connection call by implicitly calling for the credentials saved in the environment:
 
@@ -225,8 +226,8 @@ After saving the file, restart R (`.rs.restartR()`), and run `Sys.getenv()` to m
 # make database connection
 myconn <- DBI::dbConnect(drv = odbc::odbc(),
                          dsn = Sys.getenv("ODBC_DSN_NAME"),
-                         uid = Sys.getenv("SNOWFLAKE_USER"),
-                         pwd = Sys.getenv("SNOWFLAKE_PWD"))
+                         uid = Sys.getenv("SNOWFLAKE_USER")
+                        )
 ```
 
 ## Export data from Snowflake into R
