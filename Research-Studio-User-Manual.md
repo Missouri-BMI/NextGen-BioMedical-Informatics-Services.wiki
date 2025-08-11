@@ -1,34 +1,24 @@
-# What is Service Workbench (SWB)
-[Research and Engineering Studio on AWS (RES)] (https://res.nextgenbmi.umsystem.edu/) is an open source, easy-to-use web-based portal for administrators to create and manage secure cloud-based research and engineering environments. Using RES, scientists and engineers can visualize data and run interactive applications without the need for cloud expertise.
+# What is Research and Engineering Studio (RES) 
+[Research and Engineering Studio](https://res.nextgenbmi.umsystem.edu/) is an open source, easy-to-use web-based portal for administrators to create and manage secure cloud-based research and engineering environments. Using RES, scientists and engineers can visualize data and run interactive applications without the need for cloud expertise. Enables users to launch Windows and Linux virtual desktops with pre-installed applications and tools. 
 ### _Disclaimer: End users refrain from extracting row level data from the designated environment._
 
 ***************************************
 
 # Account Initialization
-Upon approval of account request, an AWS user account will be created for you. A verification email will be sent to the registered email address for account initialization, which includes a) verifying email address, b) setting up password, c) setting up multi-factor authentication (MFA) on your chosen device. Once the initial setup is completed, go to the AWS SWB login portal: 
+Upon approval of account request, an AWS user account will be created for you. A verification email will be sent to the registered email address for account initialization, which includes a) verifying email address, b) setting up password, c) setting up multi-factor authentication (MFA) on your chosen device. Once the initial setup is completed, go to the RES login portal: 
 
-> [aws.nextgenbmi.umsystem.edu](http://aws.nextgenbmi.umsystem.edu)
+> [res.nextgenbmi.umsystem.edu](http://res.nextgenbmi.umsystem.edu)
 
-You should be able to see the following landing page and log into the service workbench portal with your AWS credentials and MFA. Make sure to bookmark the above url for recurrent visits. 
+You should be able to see the following landing page and log into the RES portal with your AWS credentials and MFA. Make sure to bookmark the above url for recurrent visits. 
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73365776/234323190-349fb10c-cc82-49fc-b145-beda917b19d4.png">
-</p>
-
-
-*Note: you will be re-directed to the AWS SSO log-in page to sign into your service workbench page. If not re-directed, that usually suggests that your current AWS session hasn’t expired.*
+*Note: you will be re-directed to the AWS SSO log-in page to sign into your RES page. If not re-directed, that usually suggests that your current AWS session hasn’t expired.*
 
 After successfully loggin in, the home page of your AWS SWB space looks like the following with 4 sub-sections found on the sidebar: 
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73365776/234323796-32b79d68-3d4d-4f5f-bf45-8779cb35d94e.png">
-</p>
+![Screenshot 2025-08-11 113739](https://github.com/user-attachments/assets/1f7caab4-b9c6-4f1f-ae6e-688f75163703)
 
-- Dashboard: default home page to show your computational spending over the past 30 days
-- SSH Keys: SSH keys generation for linux workspace log-in
-- Studies: Navigate to create or access My Study, Organization Study or Open Data study. 
-- Workspaces: Navigate to create stand-along workspaces or access existing workspaces
-
+- Dashboard: Launch and manage virtual and shared dashboards 
+- Environment Management: Review and manage assigned projects 
 
 ***************************************
 
