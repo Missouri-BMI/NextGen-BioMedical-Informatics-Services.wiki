@@ -1,6 +1,5 @@
 # What is Service Workbench (SWB)
-[Service workbench](https://docs.aws.amazon.com/solutions/latest/service-workbench-on-aws/overview.html) is a self-service analytical platform that operates on a web-based portal, which provide a collaborative research and data democratization solution to the researchers. Researchers in an organization can access a portal, quickly find data that they are interested in, with a few clicks, analyze data using their favorite analytical tools as well as machine learning service such as the [Amazon SageMaker](https://aws.amazon.com/sagemaker/) notebooks. This platform can also be used to manage and facilitate virtual classrooms.
-
+[Research and Engineering Studio on AWS (RES)] (https://res.nextgenbmi.umsystem.edu/) is an open source, easy-to-use web-based portal for administrators to create and manage secure cloud-based research and engineering environments. Using RES, scientists and engineers can visualize data and run interactive applications without the need for cloud expertise.
 ### _Disclaimer: End users refrain from extracting row level data from the designated environment._
 
 ***************************************
