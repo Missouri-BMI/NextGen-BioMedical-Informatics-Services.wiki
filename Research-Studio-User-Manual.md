@@ -17,14 +17,14 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 
 ![Screenshot 2025-08-11 113739](https://github.com/user-attachments/assets/1f7caab4-b9c6-4f1f-ae6e-688f75163703)
 
-- Dashboard: Launch and manage virtual and shared dashboards 
+- Desktops: Launch and manage virtual and shared desktops
 - Environment Management: Review and manage assigned projects 
 
 ***************************************
 
 # Studies and Workspaces
-## What is a Dashboard? 
-Dashboards offers a quick view of various session details, such as instance types, session states, base OS, projects, availability zones, and software stacks. It also allows administrators to navigate to the Sessions page and refresh the dashboard for updated information. 
+## What is a Desktops? 
+Desktops are used to conduct scientific research, product design, engineering simulations, or data analysis workloads. Users may also enable access to project data through shared file-systems in desktops. 
 
 <p align="center">
   <img width="800" height="1000" src="https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png">
