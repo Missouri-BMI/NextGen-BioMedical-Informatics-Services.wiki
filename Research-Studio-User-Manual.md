@@ -23,8 +23,8 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 ***************************************
 
 # Studies and Workspaces
-## What is a Study? 
-A **Study** is a mechanism **creating a shared and persistent storage space (i.e. s3 bucket)** accessible by multiple workspaces and/or multiple users. However, you may skip the study creation study to start a stand-alone workspace. But note that the stand-alone workspace will only have non-persistent storage (i.e. ephemeral storage), which will cannot be recovered if your workspace gets terminated on purpose or due to other system issue. There are two types of study: **My Study** and **Organization Study**. 
+## What is a Dashboard? 
+Dashboards offers a quick view of various session details, such as instance types, session states, base OS, projects, availability zones, and software stacks. It also allows administrators to navigate to the Sessions page and refresh the dashboard for updated information. 
 
 <p align="center">
   <img width="800" height="1000" src="https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png">
