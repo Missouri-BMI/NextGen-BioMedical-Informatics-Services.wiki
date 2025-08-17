@@ -22,7 +22,8 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 
 ***************************************
 
-## What is a Desktops? 
+## What is a Desktop? 
+
 Desktops are used to conduct scientific research, product design, engineering simulations, or data analysis workloads. Users may also enable access to project data through shared file-systems in desktops. 
 
 My Virtual Desktops: allows users create and manage Windows or Linux virtual desktops on AWS. Users can launch Amazon EC2 instances with their favorite tools and application pre-installed and configured.
