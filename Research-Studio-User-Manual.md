@@ -22,21 +22,16 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 
 ***************************************
 
-# Studies and Workspaces
 ## What is a Desktops? 
 Desktops are used to conduct scientific research, product design, engineering simulations, or data analysis workloads. Users may also enable access to project data through shared file-systems in desktops. 
 
-<p align="center">
-  <img width="800" height="1000" src="https://user-images.githubusercontent.com/73365776/234324420-cc90c1f8-8f00-4619-9609-325a1be33a63.png">
-</p> 
+My Virtual Desktops: allows users create and manage Windows or Linux virtual desktops on AWS. Users can launch Amazon EC2 instances with their favorite tools and application pre-installed and configured.
 
-**My Study** creates an individual study data storage space which is only visible to the creator. Following the steps show in the figure below to create a My Study.
+Shared Desktops: Users can see the desktops that have been shared with you. In order to connect to a desktop, the session owner must be connected as well unless you are an Admin or Owner. While sharing a session, you can configure permissions for your collaborators. For example, you can give read-only access to a teammate with whom you are collaborating.
 
-**Organization Study** creates a shared study data storage space accessible by multiple approved users to collaborate. **Most of the time, SWB administrators should have pre-created an Organization Study for you based on your request.** However,you may still create your organizaion study if needed, which may require additional parameters as shown below: 
+<img width="778" height="415" alt="Screenshot 2025-08-17 090245" src="https://github.com/user-attachments/assets/3bca5b4f-a8eb-4cd7-8abf-17807380362b" />
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73365776/234324513-bc2a293c-1c5e-47c3-8d86-36c3d2e054b7.png">
-</p>
+<img width="1510" height="618" alt="res-shareddesktops" src="https://github.com/user-attachments/assets/6f4fc076-8bc3-4a2b-8b18-a75901b324e8" />
 
 There are three pre-defined roles can be used to manage an organization study: “admin”, “read-write”, and ”read-only”. Please note that only existing and active SWB users can be added from a pre-populated list. If someone you want to add can not be found, please email < [inforamtics@health.missouri.edu](mailto:inforamtics@health.missouri.edu)> for support. 
 
@@ -83,6 +78,8 @@ Windows workspace are deployed using remote desktop protocol (RDP) under service
 Once a windows workspace has been successfully provisioned for your study, you will be provided with RDP launching parameters as follows:
 
 ![image](https://user-images.githubusercontent.com/73365776/234325864-d7cd67d2-30a3-410f-9385-b8fc6225f6b7.png)
+
+RES internal domain passwords are rotation-enforced, you'll be forewarned when expiration is coming up, and afterwards on the first post-expiration workspace login you will be required to change your password. 
 
 #### Remote Desktop Connection
 If you are a windows user, type “RDP” in the search box on taskbar and open a new Remote Desktop Connection session as shown in the figures below:
