@@ -34,12 +34,6 @@ Shared Desktops: Users can see the desktops that have been shared with you. In o
 
 <img width="1510" height="618" alt="res-shareddesktops" src="https://github.com/user-attachments/assets/6f4fc076-8bc3-4a2b-8b18-a75901b324e8" />
 
-There are three pre-defined roles can be used to manage an organization study: “admin”, “read-write”, and ”read-only”. Please note that only existing and active SWB users can be added from a pre-populated list. If someone you want to add can not be found, please email < [inforamtics@health.missouri.edu](mailto:inforamtics@health.missouri.edu)> for support. 
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73365776/234324749-b5f41116-d12b-4d21-a7da-ccd4a94f3ae3.png"
-</p>
-
 ## What is a Workspace? 
 A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. There are two ways to create your workspace:
 * create a **study-associated workspace (highly recommended)**: associating workspace with a study will enable the creation of shared and persistent storage space. 
